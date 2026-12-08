@@ -2,6 +2,7 @@ import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import './ContinueWatching.css';
+import './posterCards.css';
 import { cardHover } from '../motion';
 import { RESUME_URL, githubProjectsData } from '../data/constants';
 
@@ -11,17 +12,17 @@ interface ContinueWatchingProps {
   profile: ProfileType;
 }
 
-type Card = { title: string; imgSrc: string; link: string; external?: boolean };
+type Card = { title: string; sub?: string; imgSrc: string; link: string; external?: boolean };
 
-const RESUME: Card = { title: "Resume", imgSrc: "/cards/resume.jpg", link: RESUME_URL, external: true };
-const AI: Card = { title: "Agentic AI", imgSrc: "/cards/ai.jpg", link: "/projects" };
-const SEARCH: Card = { title: "Search & Growth", imgSrc: "/cards/search.jpg", link: "/projects" };
-const EDU: Card = { title: "Education", imgSrc: "/cards/education.jpg", link: "/work-experience" };
-const CONTACT: Card = { title: "Contact Me", imgSrc: "/cards/contact.jpg", link: "/contact-me" };
+const RESUME: Card = { title: "Resume", sub: "PDF · one page", imgSrc: "/cards/resume.jpg", link: RESUME_URL, external: true };
+const AI: Card = { title: "Agentic AI", sub: "Adobe Experience Platform", imgSrc: "/cards/ai.jpg", link: "/projects" };
+const SEARCH: Card = { title: "Search & Growth", sub: "Flipkart", imgSrc: "/cards/search.jpg", link: "/projects" };
+const EDU: Card = { title: "Education", sub: "Pace University · GTU", imgSrc: "/cards/education.jpg", link: "/work-experience" };
+const CONTACT: Card = { title: "Contact Me", sub: "Let's talk product", imgSrc: "/cards/contact.jpg", link: "/contact-me" };
 
 const REPO = (name: string): Card => {
   const p = githubProjectsData.find(x => x.title === name)!;
-  return { title: p.title, imgSrc: p.image, link: p.websiteUrl, external: true };
+  return { title: p.title, sub: p.category, imgSrc: p.image, link: p.websiteUrl, external: true };
 };
 
 const continueWatchingConfig: Record<ProfileType, Card[]> = {
@@ -52,7 +53,7 @@ const ContinueWatching: React.FC<ContinueWatchingProps> = ({ profile }) => {
             >
               <img src={pick.imgSrc} alt={pick.title} className="pick-image" draggable={false} />
               <div className="overlay">
-                <div className="pick-label">{pick.title}</div>
+                <div className="pick-label">{pick.title}{pick.sub && <span className="pick-sub">{pick.sub}</span>}</div>
               </div>
             </motion.a>
           ) : (
@@ -64,7 +65,7 @@ const ContinueWatching: React.FC<ContinueWatchingProps> = ({ profile }) => {
             >
               <img src={pick.imgSrc} alt={pick.title} className="pick-image" draggable={false} />
               <div className="overlay">
-                <div className="pick-label">{pick.title}</div>
+                <div className="pick-label">{pick.title}{pick.sub && <span className="pick-sub">{pick.sub}</span>}</div>
               </div>
             </MotionLink>
           ))}

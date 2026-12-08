@@ -3,6 +3,7 @@ import React, { useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import './TopPicksRow.css';
+import './posterCards.css';
 import { FaCode, FaBriefcase, FaProjectDiagram, FaEnvelope, FaGithub } from 'react-icons/fa';
 import { ProfileType } from '../types';
 import { staggerContainer, fadeSlideUp, cardHover } from '../motion';
@@ -11,13 +12,13 @@ interface TopPicksRowProps {
   profile: ProfileType;
 }
 
-const SKILLS = { title: "Skills", imgSrc: "/cards/skills.jpg", icon: <FaCode />, route: "/skills" };
-const PROJECTS = { title: "Case Studies", imgSrc: "/cards/projects.jpg", icon: <FaProjectDiagram />, route: "/projects" };
-const EXPERIENCE = { title: "Experience", imgSrc: "/cards/experience.jpg", icon: <FaBriefcase />, route: "/work-experience" };
-const GITHUB = { title: "GitHub Projects", imgSrc: "/cards/github.jpg", icon: <FaGithub />, route: "/github-projects" };
-const CONTACT = { title: "Contact Me", imgSrc: "/cards/contact.jpg", icon: <FaEnvelope />, route: "/contact-me" };
+const SKILLS = { title: "Skills", sub: "AI · Search · Analytics", imgSrc: "/cards/skills.jpg", icon: <FaCode />, route: "/skills" };
+const PROJECTS = { title: "Case Studies", sub: "Adobe · Flipkart · Cloudsphere", imgSrc: "/cards/projects.jpg", icon: <FaProjectDiagram />, route: "/projects" };
+const EXPERIENCE = { title: "Experience", sub: "5+ years in product", imgSrc: "/cards/experience.jpg", icon: <FaBriefcase />, route: "/work-experience" };
+const GITHUB = { title: "GitHub Projects", sub: "10 open-source tools", imgSrc: "/cards/github.jpg", icon: <FaGithub />, route: "/github-projects" };
+const CONTACT = { title: "Contact Me", sub: "Let's talk product", imgSrc: "/cards/contact.jpg", icon: <FaEnvelope />, route: "/contact-me" };
 
-const topPicksConfig: Record<ProfileType, { title: string; imgSrc: string; icon: JSX.Element; route: string }[]> = {
+const topPicksConfig: Record<ProfileType, { title: string; sub: string; imgSrc: string; icon: JSX.Element; route: string }[]> = {
   Recruiter: [GITHUB, EXPERIENCE, SKILLS, PROJECTS, CONTACT],
   'Hiring Manager': [GITHUB, PROJECTS, EXPERIENCE, SKILLS, CONTACT],
   Engineer: [GITHUB, PROJECTS, SKILLS, EXPERIENCE, CONTACT],
@@ -49,7 +50,7 @@ const TopPicksRow: React.FC<TopPicksRowProps> = ({ profile }) => {
             >
               <img src={pick.imgSrc} alt={pick.title} className="pick-image" draggable={false} />
               <div className="overlay">
-                <div className="pick-label">{pick.title}</div>
+                <div className="pick-label">{pick.title}<span className="pick-sub">{pick.sub}</span></div>
               </div>
             </motion.div>
           ))}

@@ -114,10 +114,3 @@
   text-decoration: none;
 }
 .github-projects-row .row-see-all:hover { color: var(--text-primary); }
-.github-projects-row .pick-sub {
-  display: block;
-  margin-top: 4px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  opacity: 0.9;
-}
