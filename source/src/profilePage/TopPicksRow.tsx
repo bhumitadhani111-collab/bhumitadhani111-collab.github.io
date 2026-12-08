@@ -18,10 +18,10 @@ const GITHUB = { title: "GitHub Projects", imgSrc: "/cards/github.jpg", icon: <F
 const CONTACT = { title: "Contact Me", imgSrc: "/cards/contact.jpg", icon: <FaEnvelope />, route: "/contact-me" };
 
 const topPicksConfig: Record<ProfileType, { title: string; imgSrc: string; icon: JSX.Element; route: string }[]> = {
-  Recruiter: [EXPERIENCE, SKILLS, PROJECTS, GITHUB, CONTACT],
-  'Hiring Manager': [PROJECTS, EXPERIENCE, GITHUB, SKILLS, CONTACT],
+  Recruiter: [GITHUB, EXPERIENCE, SKILLS, PROJECTS, CONTACT],
+  'Hiring Manager': [GITHUB, PROJECTS, EXPERIENCE, SKILLS, CONTACT],
   Engineer: [GITHUB, PROJECTS, SKILLS, EXPERIENCE, CONTACT],
-  Stalker: [CONTACT, GITHUB, EXPERIENCE, PROJECTS, SKILLS],
+  Stalker: [GITHUB, CONTACT, EXPERIENCE, PROJECTS, SKILLS],
 };
 
 const TopPicksRow: React.FC<TopPicksRowProps> = ({ profile }) => {

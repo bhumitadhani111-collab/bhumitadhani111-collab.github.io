@@ -55,10 +55,10 @@ const Navbar: React.FC = () => {
           </Link>
           <ul className="navbar-links">
             <li><Link to={`/profile/${encodeURIComponent(profileName)}`}>Home</Link></li>
+            <li><Link to="/github-projects">GitHub</Link></li>
             <li><Link to="/work-experience">Professional</Link></li>
             <li><Link to="/skills">Skills</Link></li>
             <li><Link to="/projects">Case Studies</Link></li>
-            <li><Link to="/github-projects">GitHub</Link></li>
             <li><Link to="/contact-me">Hire Me</Link></li>
           </ul>
         </div>
@@ -96,10 +96,10 @@ const Navbar: React.FC = () => {
             </div>
             <ul>
               <li><Link to={`/profile/${encodeURIComponent(profileName)}`} onClick={closeSidebar}><FaHome /> Home</Link></li>
+              <li><Link to="/github-projects" onClick={closeSidebar}><FaGithub /> GitHub</Link></li>
               <li><Link to="/work-experience" onClick={closeSidebar}><FaBriefcase /> Professional</Link></li>
               <li><Link to="/skills" onClick={closeSidebar}><FaTools /> Skills</Link></li>
               <li><Link to="/projects" onClick={closeSidebar}><FaProjectDiagram /> Case Studies</Link></li>
-              <li><Link to="/github-projects" onClick={closeSidebar}><FaGithub /> GitHub</Link></li>
               <li><Link to="/contact-me" onClick={closeSidebar}><FaEnvelope /> Hire Me</Link></li>
             </ul>
           </motion.div>

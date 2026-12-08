@@ -6,6 +6,7 @@ import './ProfilePage.css';
 import ProfileBanner from './ProfileBanner';
 import TopPicksRow from './TopPicksRow';
 import ContinueWatching from './ContinueWatching';
+import GithubProjectsRow from './GithubProjectsRow';
 import { profileBannerData, profiles, PROFILE_NAMES } from '../data/constants';
 import { ProfileType } from '../types';
 
@@ -32,6 +33,7 @@ const ProfilePage: React.FC = () => {
       >
         <ProfileBanner bannerData={profileBannerData} />
       </div>
+      <GithubProjectsRow />
       <TopPicksRow profile={profile} />
       <ContinueWatching profile={profile} />
     </>
