@@ -7,7 +7,7 @@ import yellowImage from '../images/yellow.png';
 // Everything on the site is drawn from Bhumi's resume. Edit here, not in the pages.
 
 export const RESUME_URL = '/assets/files/bhumi-tadhani-resume.pdf';
-export const LINKEDIN_URL = 'https://www.linkedin.com/in/b-t-0135823aa';
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/bhumi-tadhani-0135823aa/';
 export const EMAIL = 'bhumiat32@gmail.com';
 export const GITHUB_URL = 'https://github.com/bhumitadhani111-collab';
 
