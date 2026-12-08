@@ -1,0 +1,95 @@
+.profile-banner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: left;
+  background-size: cover;
+  background-position: center;
+  color: var(--text-primary);
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 40px 20px 20px 20px;
+}
+
+.banner-content {
+  position: relative;
+  max-width: 1000px;
+  width: 100%;
+  padding: 50px 0px;
+  padding-top: 10px;
+  box-sizing: border-box;
+}
+
+.banner-headline {
+  font-weight: 700;
+  font-size: clamp(1.9rem, 4.5vw, 3.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+  text-shadow: var(--shadow-sm);
+}
+
+.banner-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .banner-content {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .profile-banner {
+    /* Keep the content at the bottom of the mobile hero, where the
+       background video/image finishes. Desktop positioning is unchanged. */
+    box-sizing: border-box;
+    padding: 80px 20px max(36px, env(safe-area-inset-bottom));
+    align-items: flex-end;
+    justify-content: flex-start;
+  }
+
+  .banner-headline {
+    margin-top: 0;
+  }
+
+  .banner-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+.banner-description {
+  max-width: 640px;
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  line-height: 1.5;
+  color: var(--text-primary);
+  margin: 0 0 22px 0;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+}
+
+.banner-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin: 0 0 14px 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+}
+
+.banner-match {
+  color: #46d369;
+}
+
+.banner-stat {
+  padding: 2px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 3px;
+  font-weight: 500;
+}

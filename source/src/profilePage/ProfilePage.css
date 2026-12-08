@@ -1,0 +1,28 @@
+.profile-page {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 75vh;
+  color: var(--text-primary);
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.profile-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.55) 55%, rgba(0, 0, 0, 0.88) 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.1) 60%);
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .profile-page {
+    height: 100svh;
+    min-height: 520px;
+    padding-bottom: 0;
+    box-sizing: border-box;
+  }
+}

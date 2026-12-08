@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.854b2e13.css",
+    "main.js": "/static/js/main.b487efb3.js",
+    "static/js/453.643dccb6.chunk.js": "/static/js/453.643dccb6.chunk.js",
+    "static/media/grey.png": "/static/media/grey.bbfd7fb8e095529e355c.png",
+    "static/media/blue.png": "/static/media/blue.9b293a4a6ef065903a8f.png",
+    "static/media/netflix-sound.mp3": "/static/media/netflix-sound.a13a4aedfb5da5a27f04.mp3",
+    "static/media/yellow.png": "/static/media/yellow.2631c5cf63f02f6bbfbf.png",
+    "static/media/red.png": "/static/media/red.6138d0c52611186c9d03.png",
+    "static/media/logo-2.png": "/static/media/logo-2.525f3dd31438def8da87.png",
+    "index.html": "/index.html",
+    "main.854b2e13.css.map": "/static/css/main.854b2e13.css.map",
+    "main.b487efb3.js.map": "/static/js/main.b487efb3.js.map",
+    "453.643dccb6.chunk.js.map": "/static/js/453.643dccb6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.854b2e13.css",
+    "static/js/main.b487efb3.js"
+  ]
+}

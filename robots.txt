@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bhumitadhani111-collab.github.io/sitemap.xml
+Sitemap: https://btadhani.com/sitemap.xml

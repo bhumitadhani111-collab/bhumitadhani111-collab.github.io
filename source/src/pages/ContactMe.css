@@ -1,0 +1,251 @@
+/* === GLOBAL RESET for layout precision === */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/* ✅ MAIN CONTAINER: Full height layout with flexbox */
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* ✅ CONTENT WRAPPER pushes footer to the bottom */
+.contact-wrapper {
+  flex: 1;
+  /* Take up available space */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* Center vertically */
+  padding: 2rem 1rem;
+}
+
+/* === FOOTER — floating glass dock === */
+.contact-footer {
+  width: calc(100% - 2rem);
+  max-width: 720px;
+  margin: 0 auto 1.5rem;
+  color: var(--text-tertiary);
+  text-align: center;
+  padding: 1.25rem 1rem;
+  border-radius: var(--radius-lg);
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.social-icons a {
+  color: var(--text-secondary);
+  font-size: 1.5rem;
+  transition: transform var(--duration-fast) var(--ease-spring-out),
+    color var(--duration-base) var(--ease-standard);
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  color: var(--accent);
+}
+
+.footer-text {
+  font-size: 0.9rem;
+  color: var(--text-tertiary);
+}
+
+/* === LINKEDIN BADGE (background/blur/shadow supplied by .glass utility) === */
+.linkedin-badge-custom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  padding: 15px 20px;
+  color: var(--text-primary);
+  /* THE FIX: Increased from 350px to 600px to make the box wider */
+  max-width: 600px; 
+  width: 100%; /* Added this so it stays responsive on small screens */
+  margin-bottom: 20px;
+}
+
+.badge-avatar {
+  width: 95px;
+  height: 100px;
+  border-radius: 50%;
+  margin-right: 15px;
+  box-shadow: var(--shadow-sm);
+
+  /* THE FIX: Forces the image to crop perfectly into the circle */
+  object-fit: cover;
+}
+
+.badge-content {
+  text-align: left;
+}
+
+.badge-name {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.badge-title {
+  font-size: 0.9rem;
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.badge-description {
+  font-size: 0.85rem;
+  margin: 5px 0;
+  color: var(--text-secondary);
+}
+
+.badge-company {
+  font-size: 0.85rem;
+  color: var(--text-tertiary);
+}
+
+.badge-link {
+  display: inline-flex;
+  align-items: center;
+  background-color: #0077b5;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: background-color var(--duration-base) var(--ease-standard);
+}
+
+.badge-link:hover {
+  background-color: #005983;
+}
+
+.linkedin-icon {
+  margin-right: 5px;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+  .linkedin-badge-custom {
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+
+  .badge-avatar {
+    margin: 0 0 1rem 0;
+  }
+
+  .badge-content {
+    text-align: center;
+  }
+
+  .social-icons {
+    gap: 1rem;
+  }
+
+  .footer-text {
+    font-size: 0.8rem;
+  }
+}
+
+.coffee-icon {
+  font-size: 1.5rem;
+  color: #ff9900;
+  animation: swing 1.2s infinite ease-in-out;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 0.5rem;
+}
+
+@keyframes swing {
+
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  50% {
+    transform: rotate(20deg);
+  }
+}
+
+.white-only {
+  color: var(--text-tertiary);
+}
+
+.contact-invite {
+  font-size: 1.2rem;
+  margin: 2rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--text-secondary);
+}
+
+/* 📱 Responsive fix for smaller screens */
+@media (max-width: 768px) {
+  .contact-invite {
+    flex-direction: column;
+    text-align: center;
+    font-size: 1.1rem;
+  }
+
+  .coffee-icon {
+    font-size: 2rem;
+    margin-top: 0.5rem;
+  }
+}
+
+/* =========================================
+   Desktop Footer (Full width, flush to bottom) 
+   ========================================= */
+@media (min-width: 769px) {
+  .contact-footer {
+    width: 100%; 
+    max-width: 100%; /* Overrides the 720px limit so it spans the whole screen */
+    margin: 0; /* Removes the 1.5rem bottom margin so it touches the exact bottom */
+    border-radius: 0; /* Removes the rounded corners so it sits flush against the left, right, and bottom edges */
+    box-sizing: border-box; 
+    
+    /* Optional: If you want to keep a subtle glass border only on the top edge */
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+  }
+}
+.badge-initials {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e50914, #6b0a10);
+  color: #fff;
+  font-family: 'Bebas Neue', 'Arial Narrow', sans-serif;
+  font-size: 2.6rem;
+  letter-spacing: 0.04em;
+}
+
+.contact-line {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

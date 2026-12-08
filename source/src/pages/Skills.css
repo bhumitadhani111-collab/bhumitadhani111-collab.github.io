@@ -1,0 +1,89 @@
+.skills-container {
+  padding: 40px;
+  text-align: center;
+  color: var(--text-primary);
+  max-width: 1000px;
+  margin: auto;
+}
+
+.skills-title {
+  font-size: 2.5rem;
+  color: #da8185; /* Netflix red */
+  margin-bottom: 30px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlideIn 1s ease forwards;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.skill-card {
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(var(--blur-sm)) saturate(150%);
+  backdrop-filter: blur(var(--blur-sm)) saturate(150%);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  text-align: center;
+  color: var(--text-secondary);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--duration-base) var(--ease-standard);
+}
+
+.skill-card:hover {
+  box-shadow: var(--shadow-accent);
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.skill-name {
+  display: flex;
+  justify-content: center;
+}
+
+.letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: dropIn 0.5s forwards ease-out;
+}
+
+@keyframes dropIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.skill-description {
+  font-size: 0.9rem;
+  color: var(--text-tertiary);
+}
+
+/* Category heading */
+.category-title {
+  font-size: 1.8rem;
+  color: var(--text-primary);
+  margin: 30px 0 20px;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 5px;
+  display: inline-block;
+}
+
+/* Keyframe kept for the (currently unused) .skills-title heading above */
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(10);
+  }
+}

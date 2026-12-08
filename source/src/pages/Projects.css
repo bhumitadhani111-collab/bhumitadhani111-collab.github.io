@@ -1,0 +1,126 @@
+.projects-container {
+  padding: 120px 20px;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.project-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(var(--blur-md)) saturate(160%);
+  backdrop-filter: blur(var(--blur-md)) saturate(160%);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: box-shadow var(--duration-base) var(--ease-standard);
+}
+
+.project-card:hover {
+  box-shadow: var(--shadow-accent);
+}
+
+.project-card[href] {
+  cursor: pointer;
+}
+
+.project-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.project-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid var(--accent);
+  transition: transform var(--duration-base) var(--ease-standard);
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.05);
+}
+
+.project-details {
+  padding: 20px;
+}
+
+.project-details h3 {
+  font-size: 1.2rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.project-details p {
+  font-size: 0.8rem;
+  margin-bottom: 15px;
+  line-height: 1.2rem;
+  color: var(--text-secondary);
+}
+
+.tech-used {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.tech-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--glass-bg-subtle);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  transition: transform var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard);
+  box-shadow: var(--shadow-sm);
+}
+
+.tech-badge:hover {
+  transform: scale(1.1);
+  background-color: var(--accent);
+  color: #fff;
+  box-shadow: var(--shadow-accent);
+}
+
+.tech-badge svg {
+  margin-right: 5px;
+  font-size: 1.2rem;
+}
+
+.projects-heading {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin: 0 0 8px 0;
+}
+
+.projects-intro {
+  color: var(--text-secondary, #b3b3b3);
+  margin: 0 0 28px 0;
+}
+
+.projects-intro a {
+  color: inherit;
+}
+
+.project-category {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary, #b3b3b3);
+  margin-bottom: 4px;
+}
