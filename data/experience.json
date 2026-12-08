@@ -1,0 +1,83 @@
+{
+  "roles": [
+    {
+      "company": "Adobe",
+      "logo": "assets/images/logos/adobe.svg",
+      "title": "AI Product Manager",
+      "start": "Jun 2025",
+      "end": "Present",
+      "location": "USA",
+      "description": "Lead product for an agentic AI pilot and a RAG assistant in Adobe Experience Platform, working with engineering, data science, security, privacy, legal and governance teams.",
+      "highlights": [
+        "Led product for an agentic AI pilot with 2 use cases (Real-Time CDP audiences from natural-language briefs, Journey Optimizer anomaly flagging), cutting manual effort by 16% across 250 evaluated tasks.",
+        "Led architecture discussions on tool calling into AEP and Journey Optimizer APIs, event-driven processing of real-time profile events, production telemetry and human approval before launch.",
+        "Owned requirements for a RAG assistant for marketers' AEP questions, from embeddings and vector search to grounding and citation rules, lifting grounded answers from 84% to 92% on a 750-question benchmark.",
+        "Compared 3 LLM configurations on answer quality, latency and inference cost, and recommended model-routing and caching changes to bring down cost and P95 latency.",
+        "Led responsible AI requirements for customer data: PII protection, consent rules, role-based access, audit trails, drift monitoring and AI guardrails.",
+        "Designed 3 A/B tests on AI-assisted audience and journey-building workflows, defining KPIs and success criteria and analyzing results in Python, SQL and Customer Journey Analytics."
+      ],
+      "technologies": [
+        "Adobe Experience Platform",
+        "Real-Time CDP",
+        "Journey Optimizer",
+        "RAG",
+        "Embeddings",
+        "Vector search",
+        "LLMs",
+        "Python",
+        "SQL",
+        "Customer Journey Analytics"
+      ]
+    },
+    {
+      "company": "Flipkart",
+      "logo": "assets/images/logos/flipkart.png",
+      "title": "Product Manager",
+      "start": "Jan 2021",
+      "end": "Aug 2023",
+      "location": "India",
+      "description": "Owned product requirements for search, seller onboarding, recommendations and checkout, working with engineering, QA, supply chain and operations.",
+      "highlights": [
+        "Defined requirements for autosuggest, query understanding (spell correction, Hinglish transliteration) and personalized learning-to-rank, contributing to a 6.5% CTR lift in a 120K-session A/B test.",
+        "Simplified Seller Hub registration, GSTIN verification, catalog upload and listing-quality checks, cutting median time to first listing by 18% and incomplete listings by 12%.",
+        "Ran 3 controlled experiments on cart, address and payment steps (UPI, cards, cash on delivery), using funnel analytics to lift checkout completion by 2.8%.",
+        "Prioritized personalized recommendation upgrades on home and product pages using browsing and purchase data, each tied to an engagement or conversion goal.",
+        "Worked with supply chain and operations on demand-forecasting and inventory-availability requirements to reduce stockout-driven order cancellations in 2 categories."
+      ],
+      "technologies": [
+        "Search",
+        "Autosuggest",
+        "Query understanding",
+        "Learning-to-rank",
+        "Personalization",
+        "A/B testing",
+        "Funnel analytics",
+        "Demand forecasting",
+        "APIs"
+      ]
+    },
+    {
+      "company": "Cloudsphere IT Labs",
+      "logo": "assets/images/logos/cloudsphere-it-labs.svg",
+      "title": "Associate Product Manager",
+      "start": "Jul 2019",
+      "end": "Dec 2020",
+      "location": "India",
+      "description": "Defined event-prediction and risk-analytics products for the IT operations teams of enterprise clients.",
+      "highlights": [
+        "Turned client incident pain points into user stories and acceptance criteria for event-prediction and risk-analytics products.",
+        "Worked with data science and engineering to choose between Random Forest, XGBoost and neural-network models, balancing accuracy against false alerts.",
+        "Set data-quality rules for client log, monitoring and ticket data, plus release, validation and retraining checkpoints for Azure ML models in Azure DevOps CI/CD pipelines.",
+        "Owned production health after launch: tracked model performance, ran defect triage and root-cause analysis, and walked client stakeholders through results and next priorities."
+      ],
+      "technologies": [
+        "Random Forest",
+        "XGBoost",
+        "Neural networks",
+        "Azure ML",
+        "Azure DevOps",
+        "CI/CD"
+      ]
+    }
+  ]
+}

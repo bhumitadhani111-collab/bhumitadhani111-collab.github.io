@@ -1,0 +1,240 @@
+{
+  "projects": [
+    {
+      "name": "falsehit",
+      "category": "LLM infrastructure",
+      "description": "A FastAPI gateway that caches OpenAI-compatible chat calls with calibrated similarity thresholds, tenant isolation and measured cost savings. It stops loose semantic matches from serving confident wrong answers.",
+      "highlights": [
+        "Threshold is the smallest value whose one-sided 95% Clopper-Pearson upper bound on the false-hit rate is at or below a target.",
+        "Cache keys are partitioned by tenant, model, system prompt and sampling parameters; guards veto matches that differ in a number, negation or object.",
+        "Replay drives 5,000 labelled requests through the app offline."
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "OpenAI-compatible API",
+        "Semantic cache",
+        "Circuit breaker",
+        "Decimal ledger"
+      ],
+      "links": {
+        "source": "https://github.com/bhumitadhani111-collab/falsehit"
+      },
+      "image": "assets/images/projects/falsehit.svg",
+      "hero": {
+        "src": "assets/images/projects/falsehit-hero.jpg",
+        "alt": "falsehit — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "fantrap",
+      "category": "Text-to-SQL guardrails",
+      "description": "A guarded text-to-SQL pipeline that helps finance teams query an accounts-receivable warehouse. A sqlglot guard rejects unsafe or misleading SQL, such as fan-trap joins that inflate totals, before it executes.",
+      "highlights": [
+        "Guarded mode scored 32/35 on execution accuracy against 22/35 for raw model SQL.",
+        "Correctly refused 5/5 policy-violating questions and had 0 data leaks, against 3 leaks without the guard.",
+        "Rejections return to the model as repair feedback, with up to 2 repairs."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "sqlglot",
+        "LLM evaluation",
+        "Text-to-SQL"
+      ],
+      "links": {
+        "source": "https://github.com/bhumitadhani111-collab/fantrap"
+      },
+      "image": "assets/images/projects/fantrap.svg",
+      "hero": {
+        "src": "assets/images/projects/fantrap-hero.jpg",
+        "alt": "fantrap — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "levelworth",
+      "category": "Pricing analytics",
+      "description": "A Python toolkit that helps broadband providers analyze conjoint surveys, estimate customer preferences and willingness to pay, and simulate plan pricing with a revenue price scan.",
+      "highlights": [
+        "Models a simulated survey of 630 households, each answering 12 choice tasks, with respondent-clustered errors.",
+        "Screening flagged 32 inattentive respondents, 23 of the 30 planted.",
+        "Latent-class model found two segments with 30.3% and 69.7% shares."
+      ],
+      "technologies": [
+        "Python",
+        "Multinomial logit",
+        "Latent-class EM",
+        "Bootstrap",
+        "Market simulation"
+      ],
+      "links": {
+        "source": "https://github.com/bhumitadhani111-collab/levelworth"
+      },
+      "image": "assets/images/projects/levelworth.svg",
+      "hero": {
+        "src": "assets/images/projects/levelworth-hero.jpg",
+        "alt": "levelworth — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "donorlapse",
+      "category": "Customer analytics",
+      "description": "A Python tool that forecasts donor lapse and five-year giving for nonprofit fundraisers using a BG/BB model, and compares it with the budgeting and reactivation rules fundraisers use today.",
+      "highlights": [
+        "Fitted on about 7,300 synthetic donors acquired through 2014-2017 appeals.",
+        "Scores forecasts on held-out years against a recency heuristic and a loyalty-first mailing list.",
+        "A gate stops the spend model from being combined with frequency when |Pearson r| exceeds 0.2."
+      ],
+      "technologies": [
+        "Python",
+        "BG/BB model",
+        "Gamma-Gamma",
+        "Maximum likelihood",
+        "Holdout testing"
+      ],
+      "links": {
+        "source": "https://github.com/bhumitadhani111-collab/donorlapse"
+      },
+      "image": "assets/images/projects/donorlapse.svg",
+      "hero": {
+        "src": "assets/images/projects/donorlapse-hero.jpg",
+        "alt": "donorlapse — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "huffsite",
+      "category": "Location analytics",
+      "description": "A Python analytics tool that helps fitness-chain real-estate teams rank gym sites. A Huff gravity model forecasts member demand, cannibalisation and site contribution, and is backtested on a club that has already opened.",
+      "highlights": [
+        "Compares six candidate sites against a radius rule that ignores competitors and the chain's own clubs.",
+        "Fitted on 1,200 zones and 28 clubs, with standard errors for each parameter.",
+        "Evaluates pairs of candidate sites jointly."
+      ],
+      "technologies": [
+        "Python",
+        "Huff model",
+        "L-BFGS-B",
+        "Forecasting",
+        "Backtesting"
+      ],
+      "links": {
+        "source": "https://github.com/bhumitadhani111-collab/huffsite"
+      },
+      "image": "assets/images/projects/huffsite.svg",
+      "hero": {
+        "src": "assets/images/projects/huffsite-hero.jpg",
+        "alt": "huffsite — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "weathernorm",
+      "category": "Program evaluation",
+      "description": "A Python and DuckDB analysis tool for energy-program evaluators that estimates retrofit savings while adjusting for weather and comparison-group changes, with the naive before/after bill change shown beside the result.",
+      "highlights": [
+        "Runs 21 regressions per home and phase in DuckDB SQL to find each home's balance point.",
+        "Compares 300 participant homes with 300 comparison homes using difference in differences and a cluster bootstrap.",
+        "Separates programme savings from a post-retrofit winter that is 15% milder."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Difference in differences",
+        "Bootstrap",
+        "NumPy"
+      ],
+      "links": {
+        "source": "https://github.com/bhumitadhani111-collab/weathernorm"
+      },
+      "image": "assets/images/projects/weathernorm.svg",
+      "hero": {
+        "src": "assets/images/projects/weathernorm-hero.jpg",
+        "alt": "weathernorm — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "eobacktest",
+      "category": "Supply-chain analytics",
+      "description": "A point-in-time inventory reserve backtester for supply-chain and finance teams. It scores four reserve policies against the stock that actually went unsold, and exports results to a statically validated Power BI model.",
+      "highlights": [
+        "Replays 4 reserve policies at each quarter-end across 400 SKUs using only data known on that date.",
+        "A lookahead guard fails the build if any future-dated row is used.",
+        "Exports a CSV star schema loaded by a Power BI project."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB SQL",
+        "Power BI",
+        "TMDL",
+        "Backtesting"
+      ],
+      "links": {
+        "source": "https://github.com/bhumitadhani111-collab/eobacktest"
+      },
+      "image": "assets/images/projects/eobacktest.svg",
+      "hero": {
+        "src": "assets/images/projects/eobacktest-hero.jpg",
+        "alt": "eobacktest — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "rowseal",
+      "category": "Data security",
+      "description": "A Python library and CLI that protects multi-tenant database fields with authenticated envelope encryption, resumable key rotation and cryptographic shredding.",
+      "highlights": [
+        "Each value is sealed with AES-256-GCM, with associated data naming the tenant, table, column and row.",
+        "Key rotation is checkpointed and resumable, tested by crashing it at every commit and write.",
+        "Demo covers 3 tenants and 400 employees, with 2 planted faults."
+      ],
+      "technologies": [
+        "Python",
+        "AES-256-GCM",
+        "SQLite",
+        "KMS",
+        "Envelope encryption"
+      ],
+      "links": {
+        "source": "https://github.com/bhumitadhani111-collab/rowseal"
+      },
+      "image": "assets/images/projects/rowseal.svg",
+      "hero": {
+        "src": "assets/images/projects/rowseal-hero.jpg",
+        "alt": "rowseal — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "killpoint",
+      "category": "Stream processing",
+      "description": "A Python stream-processing simulator for EV-charging operators that tests exactly-once billing of meter readings through crashes and restarts, checked against a Polars batch oracle.",
+      "highlights": [
+        "A fault injector crashes the processor at 6 named kill points, dozens of times per run.",
+        "Windows, billed readings, state and offsets commit in a single SQLite transaction.",
+        "The same crash plan is replayed on at-least-once and at-most-once variants to show over- and under-billing."
+      ],
+      "technologies": [
+        "Python",
+        "SQLite",
+        "Polars",
+        "Event-time windows",
+        "Fault injection"
+      ],
+      "links": {
+        "source": "https://github.com/bhumitadhani111-collab/killpoint"
+      },
+      "image": "assets/images/projects/killpoint.svg",
+      "hero": {
+        "src": "assets/images/projects/killpoint-hero.jpg",
+        "alt": "killpoint — Concept render",
+        "caption": "Concept render"
+      }
+    }
+  ]
+}

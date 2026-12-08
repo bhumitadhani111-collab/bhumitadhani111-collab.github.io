@@ -1,0 +1,114 @@
+{
+  "groups": [
+    {
+      "name": "Product Management",
+      "items": [
+        "Product strategy",
+        "Roadmapping",
+        "Product discovery",
+        "Customer research",
+        "PRDs",
+        "User stories",
+        "Backlog prioritization",
+        "Agile/Scrum",
+        "Launch and release management",
+        "Stakeholder management",
+        "Cross-functional leadership"
+      ]
+    },
+    {
+      "name": "Generative AI & Evaluation",
+      "items": [
+        "LLMs",
+        "RAG",
+        "Agentic AI",
+        "Tool calling",
+        "Prompt engineering",
+        "Human-in-the-loop design",
+        "Vector search",
+        "Embeddings",
+        "OpenAI APIs",
+        "Anthropic Claude",
+        "Groundedness evaluation",
+        "Benchmarks"
+      ]
+    },
+    {
+      "name": "Responsible AI",
+      "items": [
+        "AI guardrails",
+        "AI governance",
+        "AI observability",
+        "PII protection",
+        "RBAC",
+        "Audit trails",
+        "Latency and cost trade-offs"
+      ]
+    },
+    {
+      "name": "Machine Learning & Search",
+      "items": [
+        "Predictive analytics",
+        "Forecasting",
+        "Recommendation systems",
+        "Personalization",
+        "Learning-to-rank",
+        "BM25",
+        "Query understanding",
+        "Query expansion",
+        "XGBoost",
+        "Random Forest",
+        "Neural networks"
+      ]
+    },
+    {
+      "name": "Data, MLOps & Cloud",
+      "items": [
+        "Python",
+        "SQL",
+        "Data ingestion and validation",
+        "ML pipelines",
+        "Model deployment and monitoring",
+        "Drift detection",
+        "CI/CD for ML",
+        "AWS Lambda",
+        "Azure ML",
+        "Azure DevOps"
+      ]
+    },
+    {
+      "name": "Architecture",
+      "items": [
+        "REST APIs",
+        "API integrations",
+        "Microservices",
+        "Event-driven architecture",
+        "Distributed systems",
+        "System design"
+      ]
+    },
+    {
+      "name": "Analytics & Experimentation",
+      "items": [
+        "A/B testing",
+        "Funnel analysis",
+        "Cohort analysis",
+        "KPIs and OKRs",
+        "Conversion optimization"
+      ]
+    },
+    {
+      "name": "Domains",
+      "items": [
+        "CDPs",
+        "Audience segmentation",
+        "Customer journey orchestration",
+        "Data governance",
+        "Seller onboarding",
+        "Catalog quality",
+        "Checkout and payments",
+        "Incident management"
+      ]
+    }
+  ]
+}
